@@ -1,3 +1,3 @@
 Welcome to the Cleanroom-based-microfabrication wiki!
 
-Error
+Common errors in Photolithography
